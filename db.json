@@ -1,0 +1,46 @@
+{
+    "postos": [
+      {
+        "id": 1,
+        "nome": "Posto Central",
+        "endereco": "R. Cel. Lourenço Feitosa, 45 - Centro, Tauá - CE",
+        "latitude": -6.0045,
+        "longitude": -40.2933,
+        "precos": {
+          "gasolinaComum": 5.89,
+          "gasolinaAditivada": 6.05,
+          "etanol": 4.19,
+          "dieselS10": 6.15
+        },
+        "ultimaAtualizacao": "2025-08-31T10:00:00Z"
+      },
+      {
+        "id": 2,
+        "nome": "Posto Rabeca",
+        "endereco": "Av. Cel. Vicente Alexandrino, 311 - Aldeota, Tauá - CE",
+        "latitude": -6.0081,
+        "longitude": -40.2985,
+        "precos": {
+          "gasolinaComum": 5.92,
+          "gasolinaAditivada": 6.09,
+          "etanol": 4.22,
+          "dieselS10": 6.18
+        },
+        "ultimaAtualizacao": "2025-08-31T11:30:00Z"
+      },
+      {
+        "id": 3,
+        "nome": "Posto Feitosa",
+        "endereco": "Av. Moacir Pereira Gondim - Tauazinho, Tauá - CE",
+        "latitude": -5.9922,
+        "longitude": -40.3011,
+        "precos": {
+          "gasolinaComum": 5.87,
+          "gasolinaAditivada": 6.02,
+          "etanol": 4.15,
+          "dieselS10": 6.12
+        },
+        "ultimaAtualizacao": "2025-08-30T18:45:00Z"
+      }
+    ]
+  }
