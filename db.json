@@ -1,46 +1,99 @@
 {
-    "postos": [
-      {
-        "id": 1,
-        "nome": "Posto Central",
-        "endereco": "R. Cel. Lourenço Feitosa, 45 - Centro, Tauá - CE",
-        "latitude": -6.0045,
-        "longitude": -40.2933,
-        "precos": {
-          "gasolinaComum": 5.89,
-          "gasolinaAditivada": 6.05,
-          "etanol": 4.19,
-          "dieselS10": 6.15
-        },
-        "ultimaAtualizacao": "2025-08-31T10:00:00Z"
+  "postos": [
+    {
+      "id": 1,
+      "nome": "Posto Havaí I",
+      "endereco": "R. José Simião do Nascimento, 1 - Luís Antonio de Souza, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.39,
+        "gasolinaAditivada": 6.39,
+        "etanol": 5.55,
+        "dieselComum": 6.25
       },
-      {
-        "id": 2,
-        "nome": "Posto Rabeca",
-        "endereco": "Av. Cel. Vicente Alexandrino, 311 - Aldeota, Tauá - CE",
-        "latitude": -6.0081,
-        "longitude": -40.2985,
-        "precos": {
-          "gasolinaComum": 5.92,
-          "gasolinaAditivada": 6.09,
-          "etanol": 4.22,
-          "dieselS10": 6.18
-        },
-        "ultimaAtualizacao": "2025-08-31T11:30:00Z"
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 2,
+      "nome": "Posto Havaí II",
+      "endereco": "Av. Chermont Alves de Oliveira, 897 - Sebastião César Rêgo, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.39,
+        "gasolinaAditivada": 6.39,
+        "etanol": 5.55,
+        "dieselComum": 6.25
       },
-      {
-        "id": 3,
-        "nome": "Posto Feitosa",
-        "endereco": "Av. Moacir Pereira Gondim - Tauazinho, Tauá - CE",
-        "latitude": -5.9922,
-        "longitude": -40.3011,
-        "precos": {
-          "gasolinaComum": 5.87,
-          "gasolinaAditivada": 6.02,
-          "etanol": 4.15,
-          "dieselS10": 6.12
-        },
-        "ultimaAtualizacao": "2025-08-30T18:45:00Z"
-      }
-    ]
-  }
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 3,
+      "nome": "Posto Central",
+      "endereco": "R. Monsenhor Odorico de Andrade, 2 - Centro, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.39,
+        "gasolinaAditivada": 6.39,
+        "etanol": 5.50,
+        "dieselS10": 6.25,
+        "dieselComum": 6.35
+      },
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 4,
+      "nome": "Posto Bom Jesus II",
+      "endereco": null,
+      "precos": {
+        "gasolinaComum": 6.39,
+        "gasolinaAditivada": 6.39,
+        "etanol": 5.50,
+        "dieselS10": 6.24
+      },
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 5,
+      "nome": "Posto Petrobras",
+      "endereco": "BR-020, s/n - Alto Brilhante, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.67,
+        "gasolinaAditivada": 6.70,
+        "etanol": 5.50,
+        "dieselS10": 6.33,
+        "dieselComum": 6.43
+      },
+      "ultimaAtualizacao": "2024-10-31T23:59:59Z"
+    },
+    {
+      "id": 6,
+      "nome": "Posto Imperial",
+      "endereco": "Rod. Brasília | Fortaleza, 421 - Francisco Soares de Carvalho, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.37,
+        "gasolinaAditivada": 6.37,
+        "etanol": 5.49,
+        "dieselS10": 6.23
+      },
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 7,
+      "nome": "Posto Tauá",
+      "endereco": "BR-020 - Tauá, CE",
+      "precos": {
+        "gasolinaComum": 6.38,
+        "etanol": 5.55
+      },
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    },
+    {
+      "id": 8,
+      "nome": "Posto Ipiranga",
+      "endereco": "Rua Júlio Gonçalves da Silva, 289 - Alto Brilhante, Tauá - CE",
+      "precos": {
+        "gasolinaComum": 6.28,
+        "gasolinaAditivada": 6.35,
+        "dieselS10Aditivado": 6.29
+      },
+      "ultimaAtualizacao": "2025-09-11T20:30:00Z"
+    }
+  ]
+}
