@@ -40,7 +40,7 @@
     {
       "id": 4,
       "nome": "Posto Bom Jesus II",
-      "endereco": R. Monsenhor Odorico de Andrade, 245 - Centro, Tauá - CE,
+      "endereco": "R. Monsenhor Odorico de Andrade, 245 - Centro, Tauá - CE",
       "precos": {
         "gasolinaComum": 6.39,
         "gasolinaAditivada": 6.39,
